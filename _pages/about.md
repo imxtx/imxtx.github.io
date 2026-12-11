@@ -40,10 +40,13 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a PhD student at the AI Thrust, Information Hub, Hong Kong University of Science and Technology (Guangzhou), advised by Prof. [Li Liu](https://liliu-avril.github.io/) and co-supervised by Prof. [Yutao Yue](https://yutaoyue.github.io). I received my B.E. degree in Computer Science from Hunan Normal University, and my M.S. degree in Computer Science from the University of Chinese Academy of Sciences, advised by Prof. [Hu Han](https://sites.google.com/site/huhanhomepage/). I also had the privilege of working closely with Prof. [Shiguang Shan](https://scholar.google.com.hk/citations?user=Vkzd7MIAAAAJ&hl=en) and Prof. [Xilin Chen](https://scholar.google.com.hk/citations?user=vVx2v20AAAAJ&hl=en).
+I am a PhD student at the AI Thrust, Information Hub, Hong Kong University of Science and Technology (Guangzhou), advised by Prof. [Li Liu](https://liliu-avril.github.io/) and co-supervised by Prof. [Yutao Yue](https://yutaoyue.github.io). I study how AI systems generate speech, reason about sound, and listen while speaking. My work spans text-to-speech, speech language models, full-duplex interaction, audio generation, and audio reasoning.
 
-My research focuses on text-to-speech, speech LLMs, full-duplex models, audio generation and reasoning, and interactive AI.
+I received my B.E. in Computer Science from Hunan Normal University and my M.S. in Computer Science from the University of Chinese Academy of Sciences, where I was advised by Prof. [Hu Han](https://sites.google.com/site/huhanhomepage/). I also worked closely with Prof. [Shiguang Shan](https://scholar.google.com.hk/citations?user=Vkzd7MIAAAAJ&hl=en) and Prof. [Xilin Chen](https://scholar.google.com.hk/citations?user=vVx2v20AAAAJ&hl=en).
 
-Email: txie151[at]connect.hkust-gz.edu.cn / tianxin.xie[at]outlook.com
+Email: txie151[at]connect.hkust-gz.edu.cn / tianxin.xie[at]outlook.com<br>
+WeChat: xtxtx618
+
+**Open to collaboration.** I’d love to hear from others working on speech and audio generation or spoken dialogue. Feel free to [get in touch](mailto:{{ site.data.socials.email }}).
 
 [Google Scholar](https://scholar.google.com/citations?user=zr8gtMAAAAAJ&hl=en) | [Semantic Scholar](https://www.semanticscholar.org/author/Tianxin-Xie/2334477082) | [ORCID](https://orcid.org/0009-0002-1949-0516) | [GitHub](https://github.com/imxtx)
