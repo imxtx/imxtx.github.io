@@ -8,7 +8,7 @@ profile:
   align: right
   image: my_photo.jpeg
   image_circular: false # crops the image to make it circular
-  more_info: 
+  more_info:
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
@@ -49,4 +49,10 @@ WeChat: xtxtx618
 
 **Open to collaboration.** I’d love to hear from others working on speech and audio generation or spoken dialogue. Feel free to [get in touch](mailto:{{ site.data.socials.email }}).
 
-[Google Scholar](https://scholar.google.com/citations?user=zr8gtMAAAAAJ&hl=en) | [Semantic Scholar](https://www.semanticscholar.org/author/Tianxin-Xie/2334477082) | [ORCID](https://orcid.org/0009-0002-1949-0516) | [GitHub](https://github.com/imxtx)
+<div class="profile-links">
+  <a href="https://scholar.google.com/citations?user=zr8gtMAAAAAJ&amp;hl=en"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>
+  <a href="https://www.semanticscholar.org/author/Tianxin-Xie/2334477082"><i class="ai ai-semantic-scholar" aria-hidden="true"></i> Semantic Scholar</a>
+  <a href="https://orcid.org/0009-0002-1949-0516"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a>
+  <a href="https://github.com/imxtx"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+  <a href="https://x.com/jasontse618" aria-label="X @jasontse618"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i> @jasontse618</a>
+</div>

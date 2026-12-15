@@ -78,6 +78,44 @@ ul.task-list input[type="checkbox"] {
   margin-right: 1rem;
 }
 
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    padding: 0.5rem 0.8rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.5rem;
+    background: var(--global-card-bg-color);
+    color: var(--global-text-color);
+    font-size: 0.875rem;
+    font-weight: 500;
+
+    &:hover,
+    &:focus-visible {
+      border-color: var(--global-theme-color);
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
+
+    @media (max-width: 575px) {
+      flex-grow: 1;
+      min-height: 44px;
+      padding-inline: 0.5rem;
+    }
+  }
+
+  i {
+    font-size: 1.125rem;
+    color: var(--global-theme-color);
+  }
+}
+
 .homepage-news {
   margin-top: 2rem;
 }
