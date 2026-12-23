@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: #Hong Kong University of Science and Technology (Guangzhou). China.
 
@@ -29,13 +29,17 @@ services: |
   - ACM Computing Surveys (**CSUR**), 2026
   - Pattern Recognition (**PR**), 2025
 
+awards: |
+  - ACM MM 2026 **Outstanding Paper Award**.
+  - Interspeech 2026 Audio Reasoning Challenge: **1st place** in the end-to-end model track and **3rd place** in the agent track.
+
 announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---

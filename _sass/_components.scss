@@ -167,6 +167,40 @@ ul.task-list input[type="checkbox"] {
 // Projects
 
 .projects {
+  .project-card {
+    overflow: hidden;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.75rem;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    color: var(--global-theme-color);
+
+    &:hover,
+    &:focus-visible {
+      border-color: currentColor;
+    }
+
+    .card-img-top {
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      object-position: top;
+      border-bottom: 1px solid var(--global-divider-color);
+    }
+
+    .card-title {
+      font-size: 1.35rem;
+      font-weight: 600;
+      text-wrap: balance;
+    }
+
+    .card-text {
+      color: var(--global-text-color);
+    }
+
+    i {
+      font-size: 0.8em;
+    }
+  }
+
   a {
     text-decoration: none;
 
